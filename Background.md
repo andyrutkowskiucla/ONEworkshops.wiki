@@ -2,4 +2,7 @@ All projects have inspirations. In 2012 a colleague at NYU recommended that I ta
 
 * Meaningful content
 * Simple interface
+* Impactful data
+* Provides opportunity for intervention and dialogue
+
 
