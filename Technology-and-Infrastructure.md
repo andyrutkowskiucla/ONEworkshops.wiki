@@ -1,0 +1,3 @@
+Software, tools, skills
+
+People
