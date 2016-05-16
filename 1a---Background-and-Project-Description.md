@@ -1,13 +1,13 @@
 ## Background
 
-All projects have inspirations. In 2012 a colleague at NYU recommended that I take a look at the [Green Book Project](http://library.sc.edu/digital/collections/greenbook.html) created by the South Carolina Digital Library. This project immediately resonated with me for many reasons:
+All projects have inspirations. In 2012 a colleague at NYU recommended that I take a look at the [Green Book Project](http://library.sc.edu/digital/collections/greenbook.html) created by the South Carolina Digital Library. This project resonated with me for many reasons:
 
 * Meaningful content
 * Simple interface
 * Impactful data
 * Provides opportunity for intervention and dialogue
 
-Fast forward. I am at USC Libraries and thinking about a way that I could work with archival materials and GIS. I am given a tour of the ONE Archives and shown a set of books that instantly remind me of the Green Book. They are guides to gay-friendly establishments, bars, etc. from the 60s. I think that I would like to try and replicate that project and use these guides instead. 
+Fast forward. I am at USC Libraries and thinking about a way that I could work with archival materials and GIS. I am given a tour of the ONE Archives and shown a set of books that instantly remind me of the Green Book. The ONE Archives has several different collections of guides to gay-friendly establishments, bars, etc. from the 60s. Each guide is unique with descriptions and locations and other information. I immediately think back to the Green Book project and imagine that I could try and do something similar with the guides.
 
 But . . .I want to think about the guide as a more than just the original locations that are listed inside. How does those locations connect to other archival materials? How can this guide become a guide to the collections? 
 
