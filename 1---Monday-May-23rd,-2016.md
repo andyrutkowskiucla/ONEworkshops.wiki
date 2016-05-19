@@ -1,8 +1,7 @@
 Provisional Agenda (with breaks as needed):
 
 **9:00am - 10** 
-* Introductions  
-* Background on the ONE
+* Background 
 * Mapping the ONE
 
 **10:00am - 11**
