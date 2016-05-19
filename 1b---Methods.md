@@ -1,4 +1,4 @@
-##How did we do this?
+#How did we do this?
 
 * No set methodology to begin with 
 * Project was experimental - learn and share
@@ -8,7 +8,7 @@
 * how to tell a story
 
 
-##Data
+#Data
 
 Our "data" came directly from the the Damron Guide. 
 
@@ -19,7 +19,7 @@ Here is the code book which changed from guide to guide:
 ![](https://raw.githubusercontent.com/andyrutkowskiucla/WUworkshops/master/images/damron2.JPG)
 
 
-#Geocoding
+##Geocoding
 
 The first challenge was to geocode these addresses and add the additional metadata from the code book.
 
