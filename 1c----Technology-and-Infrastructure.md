@@ -1,3 +1,10 @@
-Software, tools, skills
+##Software
+*Excel
 
-People
+*GoogleFusion
+*GoogleMyMaps
+
+ArcGIS
+
+##Team
+
