@@ -12,13 +12,15 @@
 
 Our "data" came directly from the the Damron Guide. 
 
-Here is what an example page of listings looked like:
+Here is an example page of what listings looked like:
 ![](https://raw.githubusercontent.com/andyrutkowskiucla/WUworkshops/master/images/damron1.JPG)
 
 Here is the code book which changed from guide to guide:
 ![](https://raw.githubusercontent.com/andyrutkowskiucla/WUworkshops/master/images/damron2.JPG)
 
+##Data entry
 
+Addresses were manually entered into an Excel spreadsheet. The code book information was entered as well. 
 ##Geocoding
 
 The first challenge was to geocode these addresses and add the additional metadata from the code book.
