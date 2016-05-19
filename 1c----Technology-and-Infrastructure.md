@@ -1,10 +1,8 @@
 ##Software
 *Excel
-
 *GoogleFusion
 *GoogleMyMaps
-
-ArcGIS
+*ArcGIS
 
 ##Team
 
