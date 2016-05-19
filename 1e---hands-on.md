@@ -1,1 +1,1 @@
-from data to map
+CartoDB Workshop - [@ UCLA](https://github.com/uclamapshare/cartodb-workshop)
