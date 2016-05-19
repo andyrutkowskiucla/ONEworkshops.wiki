@@ -1,13 +1,16 @@
-How did we do this?
+##How did we do this?
 
-No set methodology to begin with. Project was experimental. Provisional first steps included:
-* survey technology available
-* how to use it
-* how it might be applied to the materials that we were using
+* No set methodology to begin with 
+* Project was experimental - learn and share
+* survey technology 
+* what could we use
+* how to apply to materials
+* how to tell a story
 
 
-Our "data" came from the
-The Damron Guide. 
+##Data
+
+Our "data" came directly from the the Damron Guide. 
 
 Here is what an example page of listings looked like:
 ![](https://raw.githubusercontent.com/andyrutkowskiucla/WUworkshops/master/images/damron1.JPG)
@@ -27,7 +30,11 @@ Step 3 - Geocode!
 
 Step 4 - Verify that addresses are correct (student actually went through most of the addresses to verify location)
 
-Challenge - The longitude and latitude is not easily exportable ;-( If I had to have done it over again I would have learned how to use Google API's to geocode. Using the API you can directly get a geojson file with necessary longitude and latitude. What did we do? 
+Challenge - The longitude and latitude is not easily exportable ;-( If I had to have done it over again I would have learned how to use Google API's to geocode. Using the API you can directly get a geojson file with necessary longitude and latitude. 
+
+What did we do? 
+
+We exported a KML out of Google and then converted it using a KML to Shapefile tool in ArcGIS. Then we add the x and y coordinates to an ArcGIS map. ArcGIS
 
 
 
@@ -35,4 +42,3 @@ Challenge - The longitude and latitude is not easily exportable ;-( If I had to 
 The ONE Archives
 
 First step was acquiring necessary data from Damron Address guide so that it could be mapped. Most important aspect of this was latitude and longitude coordinates. No easy way of doing this. Hand input each address, one by one, into a spreadsheet.
-
