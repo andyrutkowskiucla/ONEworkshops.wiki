@@ -18,6 +18,9 @@ Here is what an example page of listings looked like:
 Here is the code book which changed from guide to guide:
 ![](https://raw.githubusercontent.com/andyrutkowskiucla/WUworkshops/master/images/damron2.JPG)
 
+
+#Geocoding
+
 The first challenge was to geocode these addresses and add the additional metadata from the code book.
 
 Geocoding is the process of acquiring longitude and latitude for each address. Without these you can't use the addresses in any mapping software. Many ways to geocode. Because of our smaller number we used Google Fusion tables. Why? We thought it would be the easiest, fastest, cheapest (free), way to do this. It also instantly gave us something to look at and share with others. 
