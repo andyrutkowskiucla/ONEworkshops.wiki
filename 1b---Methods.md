@@ -7,10 +7,12 @@ No set methodology to begin with. Project was experimental. Provisional first st
 
 
 Our "data" came from the
-The Damron Guide:
-example page of listings
+The Damron Guide. 
+
+Here is what an example page of listings looked like:
 ![](https://raw.githubusercontent.com/andyrutkowskiucla/WUworkshops/master/images/damron1.JPG)
-codebook
+
+Here is the code book which changed from guide to guide:
 ![](https://raw.githubusercontent.com/andyrutkowskiucla/WUworkshops/master/images/damron2.JPG)
 
 and
