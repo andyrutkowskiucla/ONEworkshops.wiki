@@ -1,13 +1,16 @@
 How did we do this?
 
 No set methodology to begin with. Project was experimental. Provisional first steps included:
-* Survey of what technology was out there
+* survey technology available
 * how to use it
-* how it might be applied to the materials that we were using.
+* how it might be applied to the materials that we were using
 
 
 Our "data"
 *The Damron Guide
+![](https://raw.githubusercontent.com/andyrutkowskiucla/WUworkshops/master/images/damron1.JPG)
+![](https://raw.githubusercontent.com/andyrutkowskiucla/WUworkshops/master/images/damron2.JPG)
+
 *The ONE Archives
 
 First step was acquiring necessary data from Damron Address guide so that it could be mapped. Most important aspect of this was latitude and longitude coordinates. No easy way of doing this. Hand input each address, one by one, into a spreadsheet.
