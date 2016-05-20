@@ -1,4 +1,8 @@
 
+##Intro to Palladio
+
+Why Palladio
+
 ##Intro to CartoDB
 
 What is CartoDB?
