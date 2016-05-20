@@ -19,3 +19,15 @@ One of my favorite films is Agnes Varda's The Gleaners and I. In the film she ex
 * Me
 * One student, Matthew del Muro, who was funded for about 1 year with a USC research grant. About 10 - 15 hours a week for two semesters.
 
+## First Iteration
+
+A free hosted Wordpress website. Layout would emphasize introduction to project and present an interactive map alongside image viewer. 
+
+## Second Iteration
+
+A free Google Sites website.
+
+## Third Iteration
+
+A free GitHub page
+
