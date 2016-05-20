@@ -21,13 +21,15 @@ One of my favorite films is Agnes Varda's The Gleaners and I. In the film she ex
 
 ## First Iteration
 
+![](https://raw.githubusercontent.com/andyrutkowskiucla/ONEworkshops/master/images/wordpressONE.JPG)
+
 A free hosted Wordpress website. Layout would emphasize introduction to project and present an interactive map alongside image viewer. 
 
 ## Second Iteration
 
+![](https://raw.githubusercontent.com/andyrutkowskiucla/ONEworkshops/master/images/googlesitesONE.JPG)
 A free Google Sites website.
 
 ## Third Iteration
 
 A free GitHub page
-
