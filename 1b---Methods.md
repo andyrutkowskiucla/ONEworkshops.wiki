@@ -7,6 +7,10 @@
 * how to apply to materials
 * how to tell a story
 
+##Balance between quality and quantity, qualitative and quantitative
+
+One question that I considered when starting the project was what would the user experience be like when interacting with the map and the materials. On the one had I definitely wanted people to discover many items and to see how they are interconnected. But on the other hand I also wanted people to not be overwhelmed by the data. 
+ 
 
 #Data
 
@@ -39,11 +43,14 @@ Challenge - The longitude and latitude is not easily exportable ;-( If I had to 
 
 What did we do? 
 
-We exported a KML out of Google and then converted it using a KML to Shapefile tool in ArcGIS. Then we add the x and y coordinates to an ArcGIS map. ArcGIS
+We exported a KML out of Google and then converted it using a KML to Shapefile tool in ArcGIS. Then we add the x and y coordinates to an ArcGIS map. For us this whole process was relatively easy and free. USC provides access to desktop ArcGIS for the campus community for free.
 
 
 
 
-The ONE Archives
+## The ONE Archives
 
-First step was acquiring necessary data from Damron Address guide so that it could be mapped. Most important aspect of this was latitude and longitude coordinates. No easy way of doing this. Hand input each address, one by one, into a spreadsheet.
+Once we had the Damron addresses in
+Here is where it got really hard, very quickly.
+
+Once 
